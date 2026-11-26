@@ -1,0 +1,6 @@
+# Release workflow 生成的本地打包目录
+/dist/
+
+# 常见系统/编辑器文件
+.DS_Store
+Thumbs.db
